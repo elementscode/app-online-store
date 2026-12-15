@@ -44,7 +44,7 @@
   },
   email: {
     live: env<boolean>("EMAIL_LIVE", false),
-    from: "Online Store <orders@millrow.coffee>",
+    from: "Alder Coffee <orders@example.com>",
     host: env("SMTP_HOST"),
     port: env<number>("SMTP_PORT", 587),
     user: env("SMTP_USER"),

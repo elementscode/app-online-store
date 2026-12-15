@@ -27,7 +27,7 @@ export class SendOrderEmailJob extends Job<SendOrderEmailJobFields> {
     if (this.fields.kind === "confirmation") {
       email({
         to: order.email,
-        subject: `Your Online Store order #${order.number}`,
+        subject: `Your Alder Coffee order #${order.number}`,
         body: new OrderConfirmationEmail({ detail }),
       });
     } else {

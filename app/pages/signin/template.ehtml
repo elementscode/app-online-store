@@ -14,8 +14,8 @@ interface SigninForm {
   error: string;
 }
 
-const DEMO_EMAIL = "admin@millrow.coffee";
-const DEMO_PASSWORD = "millrow-admin";
+const DEMO_EMAIL = "admin@example.com";
+const DEMO_PASSWORD = "demo-admin";
 
 function onSubmit(form: SigninForm) {
   try {

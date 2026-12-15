@@ -42,8 +42,8 @@ import { Badge } from "@elements/ui/badge";
     <footer class="site-footer">
       <div class="site-footer-inner">
         <div class="site-footer-about stack is-sm">
-          <span class="site-brand">Online Store</span>
-          <p>A small roastery in an old textile mill. We roast twice a week in small batches and ship the same day.</p>
+          <span class="site-brand">Alder Coffee</span>
+          <p>A small roastery on Alder Street. We roast twice a week in small batches and ship the same day.</p>
         </div>
 
         <div class="stack is-sm">

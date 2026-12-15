@@ -7,7 +7,7 @@ export interface Cart {
   lines: CartLine[];
 }
 
-const KEY = "millrow.cart";
+const KEY = "store.cart";
 
 /**
  * A guest has no session, so the cart lives in the browser and is priced by

@@ -14,7 +14,7 @@ import { Button } from "@elements/ui/button";
 ) oninit={() => loadCart(cart)}>
   <head>
     <title>Online Store · Small-batch coffee roasters</title>
-    <meta name="description" content="Single origin coffees, house blends and brewing gear from a small-batch roastery.">
+    <meta name="description" content="Single origin coffees, house blends and brewing gear from Alder Coffee, a small-batch roastery.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
@@ -22,7 +22,7 @@ import { Button } from "@elements/ui/button";
       <section class="shop-hero">
         <div class="stack is-lg">
           <p class="eyebrow">Small-batch roasters</p>
-          <h1>Coffee roasted twice a week in an old river mill.</h1>
+          <h1>Coffee roasted twice a week in a corner shop on Alder Street.</h1>
           <p class="lede">We buy green coffee from farms we know, roast it in fifteen kilo batches, and ship it the day it comes out of the cooler.</p>
           <div class="cluster">
             <Button href="/collections/single-origin" variant="primary" size="lg">Shop single origin</Button>

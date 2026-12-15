@@ -46,7 +46,7 @@ function onPay(orderId: string, state: PayState) {
         <div class="test-checkout-head row">
           <div class="stack is-xs">
             <p class="eyebrow">Order #{detail.order.number} · {detail.order.email}</p>
-            <h1 class="page-title">Pay Online Store</h1>
+            <h1 class="page-title">Pay Alder Coffee</h1>
           </div>
           <Badge variant="warning" dot>Test mode</Badge>
         </div>
