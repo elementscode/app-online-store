@@ -90,7 +90,7 @@ function onAdd(cart: Cart, variants: LiveView<Variant>, sel: Selection) {
   private sel: Selection = { size: initialSize, grind: initialGrind, quantity: 1, photo: 0, added: "" },
 ) oninit={() => loadCart(cart)}>
   <head>
-    <title>{product.name} · Millrow Coffee</title>
+    <title>{product.name} · Online Store</title>
     <meta name="description" content={product.description}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

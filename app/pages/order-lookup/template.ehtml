@@ -50,7 +50,7 @@ function onSubmit(form: LookupForm) {
   private form: LookupForm = { email: "", number: "", error: "" },
 ) oninit={() => loadCart(cart)}>
   <head>
-    <title>Find an order · Millrow Coffee</title>
+    <title>Find an order · Online Store</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

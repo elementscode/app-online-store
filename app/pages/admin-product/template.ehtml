@@ -184,7 +184,7 @@ function saveEdit(edit: { on: boolean; draft: VariantDraft; error: string }, var
   private variantState: { error: string } = { error: "" },
 )>
   <head>
-    <title>{product.name} · Millrow admin</title>
+    <title>{product.name} · Online Store admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

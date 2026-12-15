@@ -41,7 +41,7 @@ function formatDate(d: Date | null): string {
   private cart: Cart = { lines: [] },
 ) oninit={() => setup(cart, placed)}>
   <head>
-    <title>Order #{detail.order.number} · Millrow Coffee</title>
+    <title>Order #{detail.order.number} · Online Store</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

@@ -58,7 +58,7 @@ function isNew(o: OrderRow): string {
   private filter: Filter = { status: initialStatus, query: "" },
 )>
   <head>
-    <title>Orders · Millrow admin</title>
+    <title>Orders · Online Store admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

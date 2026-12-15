@@ -54,7 +54,7 @@ function toFreeShipping(priced: PricedCart): number {
   private view: CartView = { loaded: false, priced: EMPTY },
 ) oninit={() => setup(cart, view)}>
   <head>
-    <title>Your cart · Millrow Coffee</title>
+    <title>Your cart · Online Store</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

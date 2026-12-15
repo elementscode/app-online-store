@@ -13,8 +13,8 @@ import { Button } from "@elements/ui/button";
   private cart: Cart = { lines: [] },
 ) oninit={() => loadCart(cart)}>
   <head>
-    <title>Millrow Coffee · Small-batch coffee roasters</title>
-    <meta name="description" content="Single origin coffees, house blends and brewing gear from Millrow, a small-batch roastery.">
+    <title>Online Store · Small-batch coffee roasters</title>
+    <meta name="description" content="Single origin coffees, house blends and brewing gear from a small-batch roastery.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

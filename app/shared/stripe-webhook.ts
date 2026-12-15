@@ -8,7 +8,7 @@ const EVENTS = [
   "checkout.session.expired",
 ] as const;
 
-const DESCRIPTION = "Registered by Millrow";
+const DESCRIPTION = "Registered by Online Store";
 
 let ensured = "";
 

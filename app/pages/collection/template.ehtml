@@ -15,7 +15,7 @@ import { Tabs, TabsList, TabsTrigger } from "@elements/ui/tabs";
   private cart: Cart = { lines: [] },
 ) oninit={() => loadCart(cart)}>
   <head>
-    <title>{collection.name} · Millrow Coffee</title>
+    <title>{collection.name} · Online Store</title>
     <meta name="description" content={collection.description}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

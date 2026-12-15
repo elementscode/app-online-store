@@ -68,7 +68,7 @@ function fieldError(state: CheckoutState, key: keyof CheckoutForm): string {
   },
 ) oninit={() => setup(cart, state)}>
   <head>
-    <title>Checkout · Millrow Coffee</title>
+    <title>Checkout · Online Store</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

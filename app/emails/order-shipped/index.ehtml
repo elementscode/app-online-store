@@ -10,7 +10,7 @@ import { OrderLines, ShipTo } from "#app/emails/shared";
 <html (detail: OrderDetail)>
   <body class="email order-shipped">
     <div class="email-wrap">
-      <p class="brand">Millrow Coffee</p>
+      <p class="brand">Online Store</p>
       <h1>Order #{detail.order.number} is on its way</h1>
       <p>Your coffee left the roastery today.</p>
 
@@ -25,7 +25,7 @@ import { OrderLines, ShipTo } from "#app/emails/shared";
       <p><a class="button" href={`/order/${detail.order.id}`}>View your order</a></p>
 
       <div class="email-footer">
-        <p>Millrow Coffee · Questions? Reply to this email.</p>
+        <p>Online Store · Questions? Reply to this email.</p>
       </div>
     </div>
   </body>

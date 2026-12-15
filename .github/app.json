@@ -1,0 +1,86 @@
+{
+  "app": "millrow",
+  "slug": "online-store",
+  "name": "Online Store",
+  "kind": "online store",
+  "lede": "An open source online store for a small shop that sells physical products, with a catalog of size and grind variants, a cart, card checkout and an admin dashboard. You customize the online store with your AI agent as your business needs change.",
+  "features": [
+    {
+      "title": "Catalog",
+      "text": "Shoppers browse products by collection. Each product has photos, tasting notes and variants by size and grind, each variant with its own price."
+    },
+    {
+      "title": "Cart",
+      "text": "A shopper adds variants to the cart and changes quantities. The cart stays in the shopper's browser until checkout."
+    },
+    {
+      "title": "Card checkout",
+      "text": "A shopper pays by card through Stripe. In development, a test checkout page stands in for Stripe."
+    },
+    {
+      "title": "Stock counts",
+      "text": "The product page shows how many of a variant are left, and shows sold out when none remain. An order that is not paid in time returns its items to stock."
+    },
+    {
+      "title": "Order emails",
+      "text": "The shopper gets an email when an order is paid and another with the tracking number when the order ships. A shopper can also look up an order by number and email."
+    },
+    {
+      "title": "Admin dashboard",
+      "text": "The shop owner signs in to see sales for today, this week and this month, then marks orders shipped or refunds them. The owner also edits products, variants and photos."
+    }
+  ],
+  "shots": [
+    {
+      "key": "home",
+      "label": "Home",
+      "text": "The storefront with its collections and featured products."
+    },
+    {
+      "key": "product",
+      "label": "Product",
+      "text": "A product page with its photos, size and grind options, stock message and add to cart button."
+    },
+    {
+      "key": "dashboard",
+      "label": "Dashboard",
+      "text": "Sales for today, this week and this month, a revenue chart, top products and the orders ready to ship."
+    },
+    {
+      "key": "orders",
+      "label": "Orders",
+      "text": "Every order in a searchable table, with tabs for paid, shipped and refunded orders."
+    }
+  ],
+  "requests": [
+    "Add discount codes that take a percentage off the cart at checkout.",
+    "Add a subscription option to each coffee, so a customer gets a bag every two weeks.",
+    "Let customers save a review and a star rating on each product, and show the average on the product page."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "Stock counts on product pages and the order list in the admin change on every open page when an order comes in."
+    },
+    {
+      "title": "Channels",
+      "text": "The dashboard receives a message when an order is placed and updates its totals and chart."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "The shop owner's account protects the admin pages."
+    },
+    {
+      "title": "Jobs and cron",
+      "text": "A background job sends each order email, and a job that runs every five minutes releases the stock held by unpaid orders."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the function that creates the Stripe checkout session."
+    },
+    {
+      "title": "File uploads",
+      "text": "The shop owner uploads product photos from the product editor."
+    }
+  ]
+}

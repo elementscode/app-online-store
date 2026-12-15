@@ -1,0 +1,63 @@
+{
+  "base": "http://localhost:4133",
+  "out": "/Users/cmather/elements/projects/demos/_shots/online-store",
+  "debugPort": 9433,
+  "steps": [
+    {
+      "goto": "/"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "home"
+    },
+    {
+      "goto": "/products/ethiopia-guji-hambela"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "product"
+    },
+    {
+      "goto": "/signin"
+    },
+    {
+      "wait": 800
+    },
+    {
+      "type": "input[name=email]",
+      "text": "admin@millrow.coffee"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "millrow-admin"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 2000
+    },
+    {
+      "goto": "/admin"
+    },
+    {
+      "wait": 2000
+    },
+    {
+      "shot": "dashboard"
+    },
+    {
+      "goto": "/admin/orders"
+    },
+    {
+      "wait": 2000
+    },
+    {
+      "shot": "orders"
+    }
+  ]
+}

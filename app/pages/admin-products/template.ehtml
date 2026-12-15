@@ -101,7 +101,7 @@ function priceRange(variants: LiveView<Variant>, productId: string): string {
   private form: NewProduct = { name: "", collectionId: collections[0]?.id ?? "", error: "" },
 )>
   <head>
-    <title>Products · Millrow admin</title>
+    <title>Products · Online Store admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

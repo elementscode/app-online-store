@@ -36,7 +36,7 @@ function onPay(orderId: string, state: PayState) {
   private state: PayState = { busy: false, error: "" },
 ) oninit={() => loadCart(cart)}>
   <head>
-    <title>Test checkout · Millrow Coffee</title>
+    <title>Test checkout · Online Store</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
@@ -46,7 +46,7 @@ function onPay(orderId: string, state: PayState) {
         <div class="test-checkout-head row">
           <div class="stack is-xs">
             <p class="eyebrow">Order #{detail.order.number} · {detail.order.email}</p>
-            <h1 class="page-title">Pay Millrow Coffee</h1>
+            <h1 class="page-title">Pay Online Store</h1>
           </div>
           <Badge variant="warning" dot>Test mode</Badge>
         </div>
